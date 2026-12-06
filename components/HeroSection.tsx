@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BrandLogo } from "@/components/BrandLogo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { ADDRESS_LINE, BRAND_NAME } from "@/lib/brand";
+import { ADDRESS_LINE } from "@/lib/brand";
 import {
   MENSAJE_CATALOGO_PDF,
   MENSAJE_PEDIDO_GENERAL,
@@ -19,20 +19,16 @@ export function HeroSection() {
             Distribuidora de descartables · Zona sur · Rosario
           </p>
           <h1 className="font-display text-4xl font-bold italic leading-tight tracking-tight sm:text-5xl lg:text-[3.4rem]">
-            Que tu local
-            <span className="block not-italic text-white">
-              nunca se quede sin stock
-            </span>
+            Tenemos todo lo que necesitás en cotillón, repostería y descartables.
           </h1>
           <p className="max-w-xl text-lg leading-relaxed text-white/90 sm:text-xl">
-            Somos {BRAND_NAME}. Los pedidos los llevamos a todos lados en la
-            ciudad de Rosario: hacemos envíos para que tu local nunca se quede
-            sin los productos del día a día.
+            Cotillón para todo tipo de eventos, insumo de repostería y
+            descartables para todos los días. Compras por unidad o por mayor en
+            el local o por WhatsApp. Consultá el catálogo online en esta página.
           </p>
           <p className="text-base text-white/80">
-            El catálogo está por WhatsApp y online en esta página. También te
-            pasamos precios al por mayor en PDF. Los clientes registrados ven
-            descuentos exclusivos: pedí ser cliente cuando quieras.
+            Envíos. Envíos en Rosario con compras superiores a 50 mil pesos.
+            Alrededores consultar.
           </p>
 
           <div className="grid gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md sm:grid-cols-2">

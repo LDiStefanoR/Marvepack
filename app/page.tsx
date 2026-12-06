@@ -1,6 +1,5 @@
 import { AboutSection } from "@/components/AboutSection";
 import { CatalogPreview } from "@/components/CatalogPreview";
-import { ClientsSection } from "@/components/ClientsSection";
 import { ContactSection } from "@/components/ContactSection";
 import { DeliverySection } from "@/components/DeliverySection";
 import { FindUsSection } from "@/components/FindUsSection";
@@ -24,7 +23,6 @@ export default async function Home() {
     <main>
       <HeroSection />
       <AboutSection />
-      <ClientsSection />
       <DeliverySection />
       <CatalogPreview productos={productos} rubros={rubros} />
       <FindUsSection />

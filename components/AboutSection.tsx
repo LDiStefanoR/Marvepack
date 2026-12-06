@@ -14,10 +14,10 @@ export function AboutSection() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:items-center">
         <div className="relative mx-auto aspect-[3/4] w-full max-w-lg overflow-hidden rounded-3xl border border-movipack/15 bg-neutral-100 shadow-lg shadow-movipack/10">
           <Image
-            src="/recursos/web/quienes-somos.webp"
+            src="/recursos/web/quienes-somos-fachada.jpg"
             alt={`Local de ${BRAND_NAME} en zona sur, Rosario`}
             fill
-            className="object-cover object-[38%_62%]"
+            className="object-cover object-center"
             sizes="(max-width: 1024px) 100vw, 520px"
             priority
           />
@@ -27,13 +27,14 @@ export function AboutSection() {
             Quiénes somos
           </p>
           <h2 className="mt-2 font-display text-3xl font-bold italic text-movipack-deep sm:text-4xl">
-            Distribuidora de zona sur, para todo Rosario
+            Un negocio familiar enfocados en brindar a nuestros clientes
+            variedad, calidad e innovación.
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-neutral-700">
-            Trabajamos gran variedad de artículos descartables: desde
-            repostería y cotillón hasta el consumible del día a día. Atendemos
-            kioscos, oficinas, restaurantes y polirubros. Decinos qué necesita
-            tu local y te armamos el pedido.
+            Lo que necesitás lo encontrás.
+          </p>
+          <p className="mt-3 text-lg leading-relaxed text-neutral-700">
+            Realizamos personalizados.
           </p>
           <ul className="mt-5 flex flex-wrap gap-2" aria-label="Rubros">
             {RUBROS.map((r) => (
