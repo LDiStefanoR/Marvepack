@@ -504,7 +504,6 @@ export function CajaDeposito({
           moraCredito={moraCredito}
           moraCuenta={moraCuenta}
           plazoGeneral={plazoCuenta}
-          topeCreditoGeneral={topeFiado}
           onVolver={() => setFichaCliente(null)}
         />
       );
